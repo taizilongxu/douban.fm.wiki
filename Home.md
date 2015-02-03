@@ -2,7 +2,7 @@
 
 1. cli.py : shell滚动界面
 2. douban.py : 主程序
-3. token_douban.py : 网络连接
+3. douban_token.py : 网络连接
 
 其他的,getch.py负责不同os的按键获取,lrc2dic.py负责歌词转换.
 
