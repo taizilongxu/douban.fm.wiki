@@ -1,13 +1,45 @@
-主要分为3个部分,
+2015年10月07日16:04:57 更新
 
-1. cli.py : shell滚动界面
-2. douban.py : 主程序
-3. douban_token.py : 网络连接
-
-其他的,getch.py负责不同os的按键获取,lrc2dic.py负责歌词转换.
-
-在douban.py中类Win继承cli.py模块的类Cli.
-
-Win接受一个来自token_douban.py模块的Doubanfm的实例,这个实例保存了网络中返回的所有信息,以供调用.
-
-Cli中有3个线程,分别负责歌曲连续播放,歌曲时间计算,歌词显示.主程序为一个while循环负责监听按键并进行响应.
+```
+.
+├── API  # 负责豆瓣fm的API
+│   ├── __init__.py
+│   ├── api.py
+│   ├── json_utils.py
+│   ├── login.py
+│   └── netease_api.py
+├── __init__.py
+├── colorset  # 存储颜色主题
+│   ├── __init__.py
+│   ├── colors.py
+│   ├── theme.py
+├── config.py  # 获取本地或者网络config
+├── controller  # 界面及播放器控制
+│   ├── __init__.py
+│   ├── help_controller.py
+│   ├── lrc_controller.py
+│   ├── main_controller.py
+│   ├── manager_controller.py
+│   └── quit_controller.py
+├── dal  # 图层的处理
+│   ├── __init__.py
+│   ├── dal_help.py
+│   ├── dal_lrc.py
+│   ├── dal_main.py
+│   ├── dal_manager.py
+│   └── dal_quit.py
+├── douban.py  # 主程序
+├── getch.py  # 按键获取
+├── lrc2dic.py  # 歌词处理
+├── model.py  # 处理底层数据
+├── player.py  # 播放器控制
+└── views  # 图层显示
+    ├── __init__.py
+    ├── base_view.py
+    ├── help_view.py
+    ├── history_view.py
+    ├── lrc_view.py
+    ├── main_view.py
+    ├── manager_view.py
+    └── quit_view.py
+```
