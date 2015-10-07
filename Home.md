@@ -43,3 +43,4 @@
     ├── manager_view.py
     └── quit_view.py
 ```
+![](https://raw.githubusercontent.com/taizilongxu/douban.fm/master/img/doubanfm.jpg)
